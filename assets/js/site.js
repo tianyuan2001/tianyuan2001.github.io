@@ -70,9 +70,14 @@
   function initVisitorMap() {
     const map = document.querySelector('[data-visitor-map]');
     if (!map) return;
+    const error = map.querySelector('[data-visitor-map-error]');
+    const script = map.querySelector('[data-visitor-map-script]');
+    if (script) {
+      script.addEventListener('error', () => { error.hidden = false; });
+      if (script.dataset.loadError === 'true') error.hidden = false;
+    }
     const image = map.querySelector('[data-visitor-map-image]');
     if (!image) return;
-    const error = map.querySelector('[data-visitor-map-error]');
     function update(failed) {
       image.hidden = failed;
       error.hidden = !failed;
