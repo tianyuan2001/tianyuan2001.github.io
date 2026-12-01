@@ -18,8 +18,8 @@ scholar:
 visitor_map:
   enabled: true
   provider: "mapmyvisitors"
-  # Paste the d= value from your MapMyVisitors globe.js embed code.
-  mapmyvisitors_id: "RksD9BRHdEqy8TpDOiyEK1UsW_X5eCvVUCgbKKeVyFY"
+  # Paste the d= value from your MapMyVisitors flat map.js embed code.
+  mapmyvisitors_id: "WToJ5N_rX5DHYukXYudNKjwMrGWfKgVsD-c3oq3vmc0"
   # Use the URLs generated for your own Flag Counter; never a sample counter.
   flagcounter_image_url: "https://s05.flagcounter.com/map/DF5U/size_s/txt_526170/border_FFFFFF/pageviews_0/viewers_3/flags_0/"
   flagcounter_stats_url: "https://info.flagcounter.com/DF5U"

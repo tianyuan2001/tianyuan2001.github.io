@@ -32,19 +32,21 @@ OUTPUT_DIR=/tmp/homepage-scholar-results /tmp/homepage-scholar/bin/python google
 
 ## 左侧累计访客地图
 
-当前使用 **MapMyVisitors 地球组件**，采用用户于 2026-11-30 提供的本站专属嵌入代码，通过 HTTPS 加载 `globe.js`。
+当前使用 **MapMyVisitors 平面地图组件**，采用用户于 2026-12-01 提供的嵌入代码，通过 HTTPS 加载 `map.js`，保留 `cl=ffffff&w=a` 参数。
+
+地球版的 `globe_call_home.js` 曾返回 HTML，浏览器报 `ERR_BLOCKED_BY_ORB`。平面版使用 `widget_call_home.js`；切换时验证其返回可解析的 JSONP，关联统计档案 `/web/1c9rh`。接口响应检查不等于已验证浏览器执行或访客计数增长，发布后仍需检查。
 
 配置位于 `_config.yml` 的 `visitor_map`：
 
 - `enabled`：设为 `false` 可关闭地图和第三方请求。
 - `provider: mapmyvisitors`：当前地图服务。
-- `mapmyvisitors_id`：生成代码中 `d=` 后面的完整值。脚本元素 ID 保持为服务要求的 `mmvst_globe`。
+- `mapmyvisitors_id`：生成代码中 `d=` 后面的完整值。脚本元素 ID 保持为服务要求的 `mapmyvisitors`。
 - `flagcounter_image_url` / `flagcounter_stats_url`：保留原计数器 `DF5U` 的配置；切换为 `provider: flagcounter` 可重新使用，但当前页面不会加载或累计该计数器。
 - `clustrmaps_id`：保留备用；配置 ID 后可切换 `provider: clustrmaps`。
 
 组件位于左侧个人资料下方，移动端在资料区正常排列。使用官方脚本原有的加载方式，不代理或缓存到本仓库；脚本请求失败时显示不可用提示，禁用 JavaScript 时显示启用提示。现有样式限制图片、画布和 iframe 不超出侧栏宽度。
 
-更换服务不会自动迁移 Flag Counter 的历史记录。新地图的统计由 MapMyVisitors 管理，IP 代理、本地预览、重复访问判定和广告拦截器都会影响统计。地球展示依赖第三方服务可访问；本站只能检测入口脚本的加载错误，不能保证脚本内部的后续请求成功。
+更换服务不会自动迁移 Flag Counter 的历史记录。新地图的统计由 MapMyVisitors 管理，IP 代理、本地预览、重复访问判定和广告拦截器都会影响统计。地图展示依赖第三方服务可访问；本站只能检测入口脚本的加载错误，不能保证脚本内部的后续请求成功。
 
 ## 本地预览与验证
 
