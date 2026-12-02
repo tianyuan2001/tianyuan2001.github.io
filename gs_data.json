@@ -1,14 +1,14 @@
 {
   "name": "Tianyuan Zhang（张天缘）",
-  "citedby": 807,
-  "updated": "2026-11-28T16:55:05.946925+00:00",
+  "citedby": 811,
+  "updated": "2026-12-02T05:50:47.349495+00:00",
   "publications": {
     "w0mmwl4AAAAJ:roLk4NBRz8UC": {
       "num_citations": 188,
       "title": "Jailbreak Vision Language Models via Bi-modal Adversarial Prompt"
     },
     "w0mmwl4AAAAJ:MXK_kJrjxJIC": {
-      "num_citations": 116,
+      "num_citations": 117,
       "title": "Compromising LLM-driven Embodied Agents with Contextual Backdoor Attacks"
     },
     "w0mmwl4AAAAJ:3fE2CSJIrl8C": {
@@ -23,13 +23,13 @@
       "num_citations": 52,
       "title": "Cloud Workload Turning Points Prediction via Cloud Feature-enhanced Deep Learning"
     },
+    "w0mmwl4AAAAJ:d1gkVwhDpl0C": {
+      "num_citations": 41,
+      "title": "RobustMQ: Benchmarking Robustness of Quantized Models"
+    },
     "w0mmwl4AAAAJ:WF5omc3nYNoC": {
       "num_citations": 40,
       "title": "Towards Robust Physical-world Backdoor Attacks on Lane Detection"
-    },
-    "w0mmwl4AAAAJ:d1gkVwhDpl0C": {
-      "num_citations": 40,
-      "title": "RobustMQ: Benchmarking Robustness of Quantized Models"
     },
     "w0mmwl4AAAAJ:8k81kl-MbHgC": {
       "num_citations": 35,
@@ -56,7 +56,7 @@
       "title": "Human-aligned robust multimodal cognitive state recognition from ocular and behavioral signals in autonomous driving"
     },
     "w0mmwl4AAAAJ:YOwf2qJgpHMC": {
-      "num_citations": 15,
+      "num_citations": 16,
       "title": "Adversarial Generation and Collaborative Evolution of Safety-Critical Scenarios for Autonomous Vehicles"
     },
     "w0mmwl4AAAAJ:KlAtU1dfN6UC": {
@@ -83,13 +83,13 @@
       "num_citations": 5,
       "title": "Evolving Deception: When Agents Evolve, Deception Wins"
     },
+    "w0mmwl4AAAAJ:9ZlFYXVOiuMC": {
+      "num_citations": 4,
+      "title": "SafeFlow: Semantic Information-Flow Control for Blocking Malicious Propagation in Multi-Agent Systems"
+    },
     "w0mmwl4AAAAJ:_kc_bZDykSQC": {
       "num_citations": 4,
       "title": "Towards secure and robust vision-language models in autonomous driving: A survey for perception-oriented and decision-oriented attacks"
-    },
-    "w0mmwl4AAAAJ:9ZlFYXVOiuMC": {
-      "num_citations": 3,
-      "title": "SafeFlow: Semantic Information-Flow Control for Blocking Malicious Propagation in Multi-Agent Systems"
     },
     "w0mmwl4AAAAJ:mVmsd5A6BfQC": {
       "num_citations": 3,
