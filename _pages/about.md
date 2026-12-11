@@ -14,6 +14,11 @@ I am a PhD student at State Key Laboratory of Software Development Environment a
 
 My research interest includes Trustworthy AI, Embodied Agent, and Autonomous Driving. {% include scholar-stats.html %}
 
+<p style="color: #d9534f;">
+  <strong>We welcome motivated and enthusiastic undergraduate students interested in research internships, as well as prospective Master's and Ph.D. students, to join our team.</strong>
+  Feel free to reach out!
+</p>
+
 # 🔥 News
 {: #news}
 
@@ -33,6 +38,7 @@ My research interest includes Trustworthy AI, Embodied Agent, and Autonomous Dri
 - **CAST Young Science and Technology Talent Cultivation Program (Doctoral Student Special Plan)**, 2026.
 - **China National Scholarship**, 2026.
 - **IJCAI DDL2.0 Best Student Paper Award**, 2026.
+- **ICML Gold Reviewer Award**, 2026.
 - **Jiuhao Scholarship Special Prize (only 3 PhDs university-wide)**, 2025.
 - **ACM MM Most Popular Demo Award**, 2025.
 - **BUAA Outstanding Research Project**, 2023. 
