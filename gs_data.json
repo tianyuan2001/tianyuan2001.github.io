@@ -1,22 +1,22 @@
 {
   "name": "Tianyuan Zhang（张天缘）",
-  "citedby": 811,
-  "updated": "2026-12-02T05:50:47.349495+00:00",
+  "citedby": 831,
+  "updated": "2026-12-13T23:51:29.668088+00:00",
   "publications": {
     "w0mmwl4AAAAJ:roLk4NBRz8UC": {
-      "num_citations": 188,
+      "num_citations": 189,
       "title": "Jailbreak Vision Language Models via Bi-modal Adversarial Prompt"
     },
     "w0mmwl4AAAAJ:MXK_kJrjxJIC": {
-      "num_citations": 117,
+      "num_citations": 122,
       "title": "Compromising LLM-driven Embodied Agents with Contextual Backdoor Attacks"
     },
     "w0mmwl4AAAAJ:3fE2CSJIrl8C": {
-      "num_citations": 64,
+      "num_citations": 67,
       "title": "Manipulating Multimodal Agents via Cross-Modal Prompt Injection"
     },
     "w0mmwl4AAAAJ:0EnyYjriUFMC": {
-      "num_citations": 63,
+      "num_citations": 65,
       "title": "Visual Adversarial Attack on Vision-language Models for Autonomous Driving"
     },
     "w0mmwl4AAAAJ:2osOgNQ5qMEC": {
@@ -36,11 +36,11 @@
       "title": "Black-box Adversarial Attack on Vision-language Models for Autonomous Driving"
     },
     "w0mmwl4AAAAJ:ufrVoPGSRksC": {
-      "num_citations": 31,
+      "num_citations": 32,
       "title": "LanEvil: Benchmarking the Robustness of Lane Detection to Environmental Illusions"
     },
     "w0mmwl4AAAAJ:UebtZRa9Y70C": {
-      "num_citations": 24,
+      "num_citations": 25,
       "title": "RobustE2E: Exploring the Robustness of End-to-end Autonomous driving"
     },
     "w0mmwl4AAAAJ:9yKSN-GCB0IC": {
@@ -51,13 +51,13 @@
       "num_citations": 20,
       "title": "Attack End-to-end Autonomous Driving Through Module-wise Noise"
     },
-    "w0mmwl4AAAAJ:QIV2ME_5wuYC": {
-      "num_citations": 16,
-      "title": "Human-aligned robust multimodal cognitive state recognition from ocular and behavioral signals in autonomous driving"
-    },
     "w0mmwl4AAAAJ:YOwf2qJgpHMC": {
-      "num_citations": 16,
+      "num_citations": 18,
       "title": "Adversarial Generation and Collaborative Evolution of Safety-Critical Scenarios for Autonomous Vehicles"
+    },
+    "w0mmwl4AAAAJ:QIV2ME_5wuYC": {
+      "num_citations": 17,
+      "title": "Human-aligned robust multimodal cognitive state recognition from ocular and behavioral signals in autonomous driving"
     },
     "w0mmwl4AAAAJ:KlAtU1dfN6UC": {
       "num_citations": 14,
@@ -79,29 +79,29 @@
       "num_citations": 6,
       "title": "Benchmarking the Robustness of Quantized Models"
     },
+    "w0mmwl4AAAAJ:9ZlFYXVOiuMC": {
+      "num_citations": 5,
+      "title": "SafeFlow: Semantic Information-Flow Control for Blocking Malicious Propagation in Multi-Agent Systems"
+    },
+    "w0mmwl4AAAAJ:mVmsd5A6BfQC": {
+      "num_citations": 5,
+      "title": "SafeGen: Goal-Conditioned Video Diffusion of Safety-Critical Scenarios for VLM-Based Autonomous Driving"
+    },
     "w0mmwl4AAAAJ:M3ejUd6NZC8C": {
       "num_citations": 5,
       "title": "Evolving Deception: When Agents Evolve, Deception Wins"
-    },
-    "w0mmwl4AAAAJ:9ZlFYXVOiuMC": {
-      "num_citations": 4,
-      "title": "SafeFlow: Semantic Information-Flow Control for Blocking Malicious Propagation in Multi-Agent Systems"
     },
     "w0mmwl4AAAAJ:_kc_bZDykSQC": {
       "num_citations": 4,
       "title": "Towards secure and robust vision-language models in autonomous driving: A survey for perception-oriented and decision-oriented attacks"
     },
-    "w0mmwl4AAAAJ:mVmsd5A6BfQC": {
+    "w0mmwl4AAAAJ:4DMP91E08xMC": {
       "num_citations": 3,
-      "title": "SafeGen: Goal-Conditioned Video Diffusion of Safety-Critical Scenarios for VLM-Based Autonomous Driving"
+      "title": "Benchmarking the Robustness of Autonomous Driving to Environmental Illusions: A Lane Perception Perspective"
     },
     "w0mmwl4AAAAJ:ULOm3_A8WrAC": {
       "num_citations": 3,
       "title": "MetAdv: A Unified and Interactive Adversarial Testing Platform for Autonomous Driving"
-    },
-    "w0mmwl4AAAAJ:4DMP91E08xMC": {
-      "num_citations": 2,
-      "title": "Benchmarking the Robustness of Autonomous Driving to Environmental Illusions: A Lane Perception Perspective"
     },
     "w0mmwl4AAAAJ:aqlVkmm33-oC": {
       "num_citations": 1,
