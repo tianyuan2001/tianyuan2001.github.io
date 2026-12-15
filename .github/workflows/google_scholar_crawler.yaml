@@ -3,7 +3,9 @@ name: Get Citation Data
 on:
   workflow_dispatch:
   schedule:
+    # 16:17 and 22:37 in Shanghai
     - cron: '17 8 * * *'
+    - cron: '37 14 * * *'
   push:
     branches: [main]
 
@@ -17,7 +19,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -35,8 +37,10 @@ jobs:
         env:
           GOOGLE_SCHOLAR_ID: ${{ secrets.GOOGLE_SCHOLAR_ID }}
           OUTPUT_DIR: ${{ runner.temp }}/scholar-results
-        run: python google_scholar_crawler/main.py
+        run: python google_scholar_crawler/update.py
+        id: fetch
       - name: Publish successful results
+        if: steps.fetch.outputs.skipped != 'true'
         env:
           OUTPUT_DIR: ${{ runner.temp }}/scholar-results
           STATS_DIR: ${{ runner.temp }}/scholar-branch

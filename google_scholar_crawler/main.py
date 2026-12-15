@@ -35,10 +35,15 @@ def serialize_author(author):
 
 def main():
     from scholarly import scholarly
+    from scholarly._proxy_generator import MaxTriesExceededException
     scholarly.set_timeout(30)
     scholarly.set_retries(2)
-    author = scholarly.search_author_id(scholar_id())
-    scholarly.fill(author, sections=['basics', 'indices', 'publications'])
+    try:
+        author = scholarly.search_author_id(scholar_id())
+        scholarly.fill(author, sections=['basics', 'indices', 'publications'])
+    except MaxTriesExceededException as exc:
+        print(f'Scholar fetch failed: {exc}', flush=True)
+        raise SystemExit(os.EX_TEMPFAIL) from exc
     data = serialize_author(author)
     output = Path(os.environ.get('OUTPUT_DIR', 'results'))
     output.mkdir(parents=True, exist_ok=True)
