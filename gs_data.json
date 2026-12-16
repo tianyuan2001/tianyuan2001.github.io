@@ -1,14 +1,14 @@
 {
   "name": "Tianyuan Zhang（张天缘）",
-  "citedby": 831,
-  "updated": "2026-12-15T05:14:41.865348+00:00",
+  "citedby": 832,
+  "updated": "2026-12-16T07:10:07.904637+00:00",
   "publications": {
     "w0mmwl4AAAAJ:roLk4NBRz8UC": {
       "num_citations": 189,
       "title": "Jailbreak Vision Language Models via Bi-modal Adversarial Prompt"
     },
     "w0mmwl4AAAAJ:MXK_kJrjxJIC": {
-      "num_citations": 122,
+      "num_citations": 123,
       "title": "Compromising LLM-driven Embodied Agents with Contextual Backdoor Attacks"
     },
     "w0mmwl4AAAAJ:3fE2CSJIrl8C": {
