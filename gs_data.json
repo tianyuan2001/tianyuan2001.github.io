@@ -1,10 +1,10 @@
 {
   "name": "Tianyuan Zhang（张天缘）",
-  "citedby": 832,
-  "updated": "2026-12-16T18:58:11.187101+00:00",
+  "citedby": 835,
+  "updated": "2026-12-17T19:17:29.098033+00:00",
   "publications": {
     "w0mmwl4AAAAJ:roLk4NBRz8UC": {
-      "num_citations": 189,
+      "num_citations": 190,
       "title": "Jailbreak Vision Language Models via Bi-modal Adversarial Prompt"
     },
     "w0mmwl4AAAAJ:MXK_kJrjxJIC": {
@@ -52,12 +52,16 @@
       "title": "Attack End-to-end Autonomous Driving Through Module-wise Noise"
     },
     "w0mmwl4AAAAJ:YOwf2qJgpHMC": {
-      "num_citations": 18,
+      "num_citations": 19,
       "title": "Adversarial Generation and Collaborative Evolution of Safety-Critical Scenarios for Autonomous Vehicles"
     },
     "w0mmwl4AAAAJ:QIV2ME_5wuYC": {
       "num_citations": 17,
       "title": "Human-aligned robust multimodal cognitive state recognition from ocular and behavioral signals in autonomous driving"
+    },
+    "w0mmwl4AAAAJ:Zph67rFs4hoC": {
+      "num_citations": 14,
+      "title": "Bench2ADVLM: A Closed-loop Benchmark for Vision-language Models in Autonomous Driving"
     },
     "w0mmwl4AAAAJ:KlAtU1dfN6UC": {
       "num_citations": 14,
@@ -66,10 +70,6 @@
     "w0mmwl4AAAAJ:YsMSGLbcyi4C": {
       "num_citations": 14,
       "title": "Enhancing the Transferability of Adversarial Attacks with Stealth Preservation"
-    },
-    "w0mmwl4AAAAJ:Zph67rFs4hoC": {
-      "num_citations": 13,
-      "title": "Bench2ADVLM: A Closed-loop Benchmark for Vision-language Models in Autonomous Driving"
     },
     "w0mmwl4AAAAJ:5nxA0vEk-isC": {
       "num_citations": 13,
