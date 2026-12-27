@@ -1,22 +1,22 @@
 {
   "name": "Tianyuan Zhang（张天缘）",
-  "citedby": 842,
-  "updated": "2026-12-21T17:56:50.067083+00:00",
+  "citedby": 857,
+  "updated": "2026-12-27T15:23:47.501158+00:00",
   "publications": {
     "w0mmwl4AAAAJ:roLk4NBRz8UC": {
-      "num_citations": 191,
+      "num_citations": 194,
       "title": "Jailbreak Vision Language Models via Bi-modal Adversarial Prompt"
     },
     "w0mmwl4AAAAJ:MXK_kJrjxJIC": {
-      "num_citations": 125,
+      "num_citations": 127,
       "title": "Compromising LLM-driven Embodied Agents with Contextual Backdoor Attacks"
     },
     "w0mmwl4AAAAJ:3fE2CSJIrl8C": {
-      "num_citations": 67,
+      "num_citations": 70,
       "title": "Manipulating Multimodal Agents via Cross-Modal Prompt Injection"
     },
     "w0mmwl4AAAAJ:0EnyYjriUFMC": {
-      "num_citations": 65,
+      "num_citations": 66,
       "title": "Visual Adversarial Attack on Vision-language Models for Autonomous Driving"
     },
     "w0mmwl4AAAAJ:2osOgNQ5qMEC": {
@@ -28,11 +28,11 @@
       "title": "RobustMQ: Benchmarking Robustness of Quantized Models"
     },
     "w0mmwl4AAAAJ:WF5omc3nYNoC": {
-      "num_citations": 40,
+      "num_citations": 41,
       "title": "Towards Robust Physical-world Backdoor Attacks on Lane Detection"
     },
     "w0mmwl4AAAAJ:8k81kl-MbHgC": {
-      "num_citations": 35,
+      "num_citations": 37,
       "title": "Black-box Adversarial Attack on Vision-language Models for Autonomous Driving"
     },
     "w0mmwl4AAAAJ:ufrVoPGSRksC": {
@@ -47,13 +47,13 @@
       "num_citations": 22,
       "title": "Exploring the Physical-world Adversarial Robustness of Vehicle Detection"
     },
+    "w0mmwl4AAAAJ:YOwf2qJgpHMC": {
+      "num_citations": 21,
+      "title": "Adversarial Generation and Collaborative Evolution of Safety-Critical Scenarios for Autonomous Vehicles"
+    },
     "w0mmwl4AAAAJ:eQOLeE2rZwMC": {
       "num_citations": 20,
       "title": "Attack End-to-end Autonomous Driving Through Module-wise Noise"
-    },
-    "w0mmwl4AAAAJ:YOwf2qJgpHMC": {
-      "num_citations": 19,
-      "title": "Adversarial Generation and Collaborative Evolution of Safety-Critical Scenarios for Autonomous Vehicles"
     },
     "w0mmwl4AAAAJ:QIV2ME_5wuYC": {
       "num_citations": 17,
@@ -92,7 +92,7 @@
       "title": "SafeGen: Goal-Conditioned Video Diffusion of Safety-Critical Scenarios for VLM-Based Autonomous Driving"
     },
     "w0mmwl4AAAAJ:_kc_bZDykSQC": {
-      "num_citations": 4,
+      "num_citations": 5,
       "title": "Towards secure and robust vision-language models in autonomous driving: A survey for perception-oriented and decision-oriented attacks"
     },
     "w0mmwl4AAAAJ:4DMP91E08xMC": {
